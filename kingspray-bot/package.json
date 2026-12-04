@@ -1,0 +1,17 @@
+{
+  "name": "kingspray-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp con IA para Kingspray Drones",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "groq-sdk": "^0.7.0",
+    "axios": "^1.7.0",
+    "express": "^4.19.0"
+  }
+}
